@@ -1,27 +1,17 @@
 # Manas Dedge
 
-Final-year computer science student in Pune. I build and run
-[uniTAD](https://tadorg.com), where students find housing, jobs, meal plans
-and events. It runs on a FastAPI backend with a Next.js site and an Expo app.
-The code is private because people pay for it.
+I build backend systems and AI tools. I’m a final-year computer science student in Pune, available for a **six-month internship from January 2027**, anywhere in India or remote.
 
-Public work:
+## In production
 
-- **[tg-fraud-agent](https://github.com/ManasDedge08/tg-fraud-agent)**
-  investigates card-fraud alerts on a TigerGraph graph. A trained model makes
-  each call and an LLM writes up the reasoning.
-- **[RAGgoa](https://github.com/ManasDedge08/RAGgoa)** answers spoken
-  questions in eleven Indian languages. The fast tier replies in a median
-  99 ms.
-- **[manasdedge08.github.io](https://github.com/ManasDedge08/manasdedge08.github.io)**
-  is my site, one HTML file.
+I’m the sole engineer at [uniTAD](https://tadorg.com), a UK student marketplace with nearly 500 registered users. I built the FastAPI and PostgreSQL backend for the Next.js site and the React Native app in development. My [engineering write-up](https://manasdedge08.github.io/unitad.html) covers how I handle Stripe retries and what I changed after a production outage.
 
-I also presented a paper on real-time driver drowsiness detection at
-ICCIMA 2026, NIT Puducherry.
+## Selected projects
 
-System design · Security · Payments · Machine learning · CI/CD
+- **[Fraud investigation agent](https://github.com/ManasDedge08/tg-fraud-agent)** · A [benchmark investigation](https://github.com/ManasDedge08/tg-fraud-agent/blob/main/traces/HHG-014.json) linked 19 cards to one device profile. A scoring model and policy rules guide decisions. The LLM explains the evidence.
+- **[RAGgoa](https://github.com/ManasDedge08/RAGgoa)** · Voice Q&A in 11 languages. Our [local benchmark](https://github.com/ManasDedge08/RAGgoa/blob/main/reports/latency_report.md) measured a median of 11.64 ms for text retrieval and answer extraction across 300 queries in four languages.
+- **[Roadwise](https://github.com/ManasDedge08/spotter-truck-routing)** · Compares truck routes using the weather forecast for when the truck reaches each checkpoint.
 
-Python · TypeScript · SQL · FastAPI · PostgreSQL · Next.js · React Native · Claude Code
+I also presented research on real-time driver drowsiness detection at ICCIMA 2026, NIT Puducherry.
 
-[manasdedge08.github.io](https://manasdedge08.github.io) ·
-[LinkedIn](https://linkedin.com/in/manas-dedge) · dedgemanas@gmail.com
+[Portfolio](https://manasdedge08.github.io/) · [Résumé](https://manasdedge08.github.io/Manas_Dedge_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/manas-dedge/) · [Email](mailto:dedgemanas@gmail.com)
